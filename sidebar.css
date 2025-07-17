@@ -1,0 +1,24 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 150px;
+  background-color: white;
+  border-left: solid gray 2px;
+}
+
+.logo-name {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.system-name {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.logo {
+  width: 50px;
+}
