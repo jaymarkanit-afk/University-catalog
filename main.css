@@ -91,3 +91,27 @@ body {
   margin-top: 10px;
   border-radius: 3px;
 }
+
+.no-books {
+  display: none;
+  margin-top: 40px; /* space from other content */
+}
+
+.no-books.active {
+  display: flex;
+  justify-content: center;
+}
+
+.no-books p {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: roboto;
+}
+
+.no-books img {
+  height: 50px;
+  width: 60px;
+  display: flex;
+  margin-top: 20px;
+  margin-left: 10px;
+}

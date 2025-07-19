@@ -20,10 +20,14 @@
   <body>
     <div class="header">
       <div class="search">
-        <button class="search-button">
+        <button class="search-button js-search-button">
           <img class="search-icon" src="icons/search.png" />
         </button>
-        <input class="searchbar" placeholder="Search your favourite books" />
+        <input
+          type="search"
+          class="searchbar js-searchbar"
+          placeholder="Search your favourite books"
+        />
       </div>
 
       <div class="notif">
@@ -41,6 +45,11 @@
 
     <div class="main-grid">
       <div class="grid-container js-grid-container"></div>
+    </div>
+
+    <div class="no-books js-no-books">
+      <p>No existing books</p>
+      <img src="icons/sad.png" />
     </div>
 
     <script src="scripts/books.js"></script>

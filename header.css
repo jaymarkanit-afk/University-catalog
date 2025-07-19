@@ -37,7 +37,7 @@
 }
 
 .searchbar {
-  height: 35px;
+  height: 42px;
   background-color: rgb(236, 236, 236);
   border: solid white;
   color: gray;
@@ -55,6 +55,15 @@
 .searchbar::placeholder {
   font-family: roboto, arial;
   color: gray;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  cursor: pointer;
+  background: url("../icons/delete.png");
+  background-size: contain;
+  height: 16px;
+  width: 16px;
 }
 
 .search-button {
