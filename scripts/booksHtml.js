@@ -6,8 +6,15 @@ function searchBook(searchBook) {
     const cleanAuthor = book.bookAuthor
       .toLowerCase()
       .replace(/[^a-z0-9 ]/gi, "");
+    const cleanIsbn = (book.isbn || "")
+      .toLowerCase()
+      .replace(/[^a-z0-9\-]/gi, "");
 
-    return cleanName.includes(cleanInput) || cleanAuthor.includes(cleanInput);
+    return (
+      cleanName.includes(cleanInput) ||
+      cleanAuthor.includes(cleanInput) ||
+      cleanIsbn.startsWith(cleanInput)
+    );
   });
 }
 

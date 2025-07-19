@@ -1,5 +1,6 @@
 const booksData = [
   {
+    isbn: "12345-54321",
     Image: "books/b8e600fc7fc5e649ae52961d9754bc64.jpg",
     ratings: "ratings/rating-50.png",
     bookName: "Can't Hurt Me",
@@ -7,6 +8,7 @@ const booksData = [
   },
 
   {
+    isbn: "12345",
     Image: "books/585b7c659a39c565051a521552cd58e4.jpg",
     ratings: "ratings/rating-45.png",
     bookName: "The Subtle Art of Not Giving a F*ck",
@@ -21,6 +23,7 @@ const booksData = [
   },
 
   {
+    isbn: "23451",
     Image: "books/585b7c659a39c565051a521552cd58e4.jpg",
     ratings: "ratings/rating-45.png",
     bookName: "The Subtle Art of Not Giving a F*ck",
@@ -28,6 +31,7 @@ const booksData = [
   },
 
   {
+    isbn: "34521",
     Image: "books/3ba2a7f5b585be7ddf1b706c4f6abff2.jpg",
     ratings: "ratings/rating-35.png",
     bookName: "Make Your Bed",
@@ -35,6 +39,7 @@ const booksData = [
   },
 
   {
+    isbn: "64321",
     Image: "books/585b7c659a39c565051a521552cd58e4.jpg",
     ratings: "ratings/rating-45.png",
     bookName: "The Subtle Art of Not Giving a F*ck",
@@ -42,6 +47,7 @@ const booksData = [
   },
 
   {
+    isbn: "21453",
     Image: "books/b8e600fc7fc5e649ae52961d9754bc64.jpg",
     ratings: "ratings/rating-50.png",
     bookName: "Can't Hurt Me",
