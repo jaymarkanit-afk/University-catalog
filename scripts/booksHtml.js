@@ -34,7 +34,8 @@ function renderBooks(bookList) {
             <img class="ratings" src="${books.ratings}" />
             <p class="book-name">${books.bookName}</p>
             <p class="book-author">${books.bookAuthor}</p>
-            <button class="book-more-info">See More</button>
+            <button class="book-more-info js-book-more-info" 
+             data-book-isbn="${books.isbn}">See More</button>
           </div>
         </div>`;
   });

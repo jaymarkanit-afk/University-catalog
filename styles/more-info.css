@@ -1,0 +1,21 @@
+.more-info-sidebar {
+  display: none;
+}
+
+.more-info-sidebar.active {
+  display: flex;
+  position: fixed;
+  right: 0;
+  top: 70px;
+  bottom: 0;
+  width: 265px;
+  background-color: #334e2b;
+}
+
+.more-info-sidebar .remove-div {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-left: 240px;
+}

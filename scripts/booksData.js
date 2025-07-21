@@ -1,6 +1,6 @@
 const booksData = [
   {
-    isbn: "12345-54321",
+    isbn: "51231-2312",
     Image: "books/b8e600fc7fc5e649ae52961d9754bc64.jpg",
     ratings: "ratings/rating-50.png",
     bookName: "Can't Hurt Me",
@@ -8,7 +8,7 @@ const booksData = [
   },
 
   {
-    isbn: "12345",
+    isbn: "00123-312",
     Image: "books/585b7c659a39c565051a521552cd58e4.jpg",
     ratings: "ratings/rating-45.png",
     bookName: "The Subtle Art of Not Giving a F*ck",
@@ -16,6 +16,7 @@ const booksData = [
   },
 
   {
+    isbn: "32141-8129",
     Image: "books/3ba2a7f5b585be7ddf1b706c4f6abff2.jpg",
     ratings: "ratings/rating-35.png",
     bookName: "Make Your Bed",
