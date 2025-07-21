@@ -5,6 +5,7 @@
 .more-info-sidebar.active {
   display: flex;
   position: fixed;
+  flex-direction: column;
   right: 0;
   top: 70px;
   bottom: 0;
@@ -18,4 +19,19 @@
   cursor: pointer;
   margin-top: 10px;
   margin-left: 240px;
+}
+
+.book-Name {
+  font-size: 15px;
+  color: white;
+  display: flex;
+  text-align: center;
+}
+
+.book-information {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-right: 100px;
 }
