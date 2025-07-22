@@ -5,6 +5,10 @@ const booksData = [
     ratings: "ratings/rating-50.png",
     bookName: "Can't Hurt Me",
     bookAuthor: "David Goggins",
+    Location: "Right Wing",
+    Shelves: "12",
+    Description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur a quidem itaque voluptatem, atque illum eius ad velit ut eaque esserecusandae perferendis nostrum asperiores culpa, quaerat qui animi ipsum! recusandae perferendis nostrum asperiores culpa, quaerat quianimi ipsum!",
   },
 
   {
@@ -13,6 +17,10 @@ const booksData = [
     ratings: "ratings/rating-45.png",
     bookName: "The Subtle Art of Not Giving a F*ck",
     bookAuthor: "Mark Manson",
+    Location: "Left Wing",
+    Shelves: "1221",
+    Description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur a quidem itaque voluptatem, atque illum eius ad velit ut eaque esserecusandae perferendis nostrum asperiores culpa, quaerat qui animi ipsum! recusandae perferendis nostrum asperiores culpa, quaerat quianimi ipsum!",
   },
 
   {
@@ -21,6 +29,10 @@ const booksData = [
     ratings: "ratings/rating-35.png",
     bookName: "Make Your Bed",
     bookAuthor: "William H. McRaven",
+    Location: "Left Wing",
+    Shelves: "12",
+    Description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur a quidem itaque voluptatem, atque illum eius ad velit ut eaque esserecusandae perferendis nostrum asperiores culpa, quaerat qui animi ipsum! recusandae perferendis nostrum asperiores culpa, quaerat quianimi ipsum!",
   },
 
   {
@@ -29,6 +41,10 @@ const booksData = [
     ratings: "ratings/rating-45.png",
     bookName: "The Subtle Art of Not Giving a F*ck",
     bookAuthor: "Mark Manson",
+    Location: "Left Wing",
+    Shelves: "20",
+    Description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur a quidem itaque voluptatem, atque illum eius ad velit ut eaque esserecusandae perferendis nostrum asperiores culpa, quaerat qui animi ipsum! recusandae perferendis nostrum asperiores culpa, quaerat quianimi ipsum!",
   },
 
   {
@@ -37,6 +53,10 @@ const booksData = [
     ratings: "ratings/rating-35.png",
     bookName: "Make Your Bed",
     bookAuthor: "William H. McRaven",
+    Location: "Right Wing",
+    Shelves: "12",
+    Description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur a quidem itaque voluptatem, atque illum eius ad velit ut eaque esserecusandae perferendis nostrum asperiores culpa, quaerat qui animi ipsum! recusandae perferendis nostrum asperiores culpa, quaerat quianimi ipsum!",
   },
 
   {
@@ -45,6 +65,10 @@ const booksData = [
     ratings: "ratings/rating-45.png",
     bookName: "The Subtle Art of Not Giving a F*ck",
     bookAuthor: "Mark Manson",
+    Location: "Right Wing",
+    Shelves: "10",
+    Description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur a quidem itaque voluptatem, atque illum eius ad velit ut eaque esserecusandae perferendis nostrum asperiores culpa, quaerat qui animi ipsum! recusandae perferendis nostrum asperiores culpa, quaerat quianimi ipsum!",
   },
 
   {
@@ -53,5 +77,9 @@ const booksData = [
     ratings: "ratings/rating-50.png",
     bookName: "Can't Hurt Me",
     bookAuthor: "David Goggins",
+    Location: "Left Wing",
+    Shelves: "13",
+    Description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur a quidem itaque voluptatem, atque illum eius ad velit ut eaque esserecusandae perferendis nostrum asperiores culpa, quaerat qui animi ipsum! recusandae perferendis nostrum asperiores culpa, quaerat quianimi ipsum!",
   },
 ];

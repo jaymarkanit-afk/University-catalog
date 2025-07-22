@@ -25,8 +25,7 @@ searchBar.addEventListener("keydown", (event) => {
       noBooksDiv.classList.remove("active");
     }
     renderBooks(searchResults);
-    afterSearch();
-
+    moreBookInformation();
     event.target.value = "";
   }
 });
