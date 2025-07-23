@@ -19,6 +19,7 @@
   margin-top: 10px;
   margin-left: 240px;
   cursor: pointer;
+  background: none;
 }
 
 .more-info-sidebar .book-information {
@@ -32,6 +33,7 @@
 .book-information img {
   width: 200px;
   height: 200px;
+  border-radius: 15px;
 }
 
 .book-information p {
