@@ -19,7 +19,6 @@
   margin-top: 10px;
   margin-left: 240px;
   cursor: pointer;
-  background: none;
 }
 
 .more-info-sidebar .book-information {
@@ -74,10 +73,11 @@
 
 .borrow-button {
   margin-top: 3px;
-  background-color: #81c784;
+  background-color: rgb(255, 216, 20);
   color: white;
   border: solid white 0;
-  padding: 12px 40px 12px 40px;
+  padding: 10px 40px 10px 40px;
   border-radius: 50px;
   cursor: pointer;
+  font-size: 15px;
 }
