@@ -1,3 +1,10 @@
+/* This file handles the "See More" functionality for books.
+ It adds event listeners to the "See More" buttons and displays */
+
+// additional information about the selected book in a sidebar.
+// It depends on booksData.js to retrieve book details.
+// It is used by bookSearches.js to ensure the functionality works after searches.
+// It also depends on booksHtml.js to render the books initially.
 function moreBookInformation() {
   const seeMoreInfo = document.querySelectorAll(".js-book-more-info");
   const moreInfoDiv = document.querySelector(".more-info-sidebar");

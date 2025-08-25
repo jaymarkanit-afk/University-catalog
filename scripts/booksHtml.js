@@ -1,3 +1,11 @@
+/*this file contains functions to render books and search through them
+and it depends on booksData.js
+and is used by bookSearches.js
+*/
+
+//this function searches through the booksData array for matches
+//and returns an array of matching books
+//it ignores case and special characters in the search
 function searchBook(searchBook) {
   const cleanInput = searchBook.replace(/[^a-z0-9 ]/gi, "");
 
@@ -18,6 +26,10 @@ function searchBook(searchBook) {
   });
 }
 
+
+//this function renders the books passed to it as an array of objects
+//it creates the html for each book and inserts it into the main grid
+//it also adds the data attribute to each "See More" button for later use
 function renderBooks(bookList) {
   let bookHtml = "";
 

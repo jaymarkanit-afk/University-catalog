@@ -1,3 +1,8 @@
+// This file contains the data for the books available in the library system.
+// Each book is represented as an object with properties such as ISBN, image URL,
+// ratings, name, author, location, shelves, and description.
+// This data is used by other scripts to render book information and handle searches.
+
 const booksData = [
   {
     isbn: "51231-2312",
