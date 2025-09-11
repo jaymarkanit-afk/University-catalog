@@ -1,6 +1,9 @@
 // This file handles the book search functionality
 // and rendering the search results on the main page.
 
+import { renderBooks, searchBook } from "./booksHtml.js";
+import { moreBookInformation } from "./seeMore.js";
+
 // This script depends on functions from booksHtml.js and seeMore.js
 const searchBar = document.querySelector(".js-searchbar");
 const searchButton = document.querySelector(".js-search-button");
@@ -16,6 +19,7 @@ searchButton.addEventListener("click", (event) => {
     noBooksDiv.classList.remove("active");
   }
   renderBooks(searchResults);
+  moreBookInformation();
 
   searchBar.value = "";
 });

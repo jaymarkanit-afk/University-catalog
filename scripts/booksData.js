@@ -3,7 +3,7 @@
 // ratings, name, author, location, shelves, and description.
 // This data is used by other scripts to render book information and handle searches.
 
-const booksData = [
+export const booksData = [
   {
     isbn: "51231-2312",
     Image: "books/b8e600fc7fc5e649ae52961d9754bc64.jpg",
