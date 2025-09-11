@@ -9,7 +9,7 @@
   right: 0;
   top: 70px;
   bottom: 0;
-  width: 265px;
+  width: 300px;
   background-color: #3f7d58;
 }
 
@@ -17,7 +17,9 @@
   width: 20px;
   height: 20px;
   margin-top: 10px;
-  margin-left: 240px;
+  align-self: end;
+  margin-right: 5px;
+  justify-content: end;
   cursor: pointer;
 }
 
@@ -43,7 +45,7 @@
 .book-Name {
   font-size: 15px;
   color: white;
-  font-size: 19px;
+  font-size: 21px;
   width: 255px;
   font-weight: 600;
   text-align: center;
@@ -52,7 +54,7 @@
 
 .book-Author {
   margin-top: -18px;
-  font-size: 13px;
+  font-size: 15px;
   color: #f0f0f0;
 }
 
@@ -63,7 +65,7 @@
 }
 
 .description {
-  font-size: 15px;
+  font-size: 16px;
   height: 130px;
   overflow: hidden;
   width: 255px;

@@ -38,7 +38,7 @@
 }
 
 .searchbar {
-  height: 42px;
+  height: 52px;
   background-color: rgb(236, 236, 236);
   border: solid white;
   color: gray;
@@ -74,7 +74,7 @@ input[type="search"]::-webkit-search-cancel-button {
   background-color: rgb(236, 236, 236);
   margin-right: -3px;
   z-index: 100;
-  height: 37px;
+  height: 47px;
   cursor: pointer;
 }
 
