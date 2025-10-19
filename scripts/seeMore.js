@@ -7,6 +7,7 @@
 // It also depends on booksHtml.js to render the books initially.
 
 import { booksData } from "./booksData.js";
+import { cart } from "../borrow-scripts/borrow-cart.js";
 
 export function moreBookInformation() {
   const seeMoreInfo = document.querySelectorAll(".js-book-more-info");
@@ -44,13 +45,33 @@ export function moreBookInformation() {
           <p class="book-Author js-book-Author">${bookAuthor}</p>
           <p class="location">Located: ${bookLocation} | Shelves: ${bookShelves}</p>
           <p class="description">${bookDescription}</p>
-          <button class="borrow-button">Borrow book</button>
+          <button class="borrow-button" data-isbn="${bookIsbn}">Borrow book</button>
         `;
 
         bookInfoContainer.innerHTML = rightSideBarHtml;
       }
     });
   });
-}
 
+  document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("borrow-button")) {
+      const bookIsbn = e.target.dataset.isbn;
+
+      let matchingItem;
+
+      cart.forEach((item) => {
+        if (item.isbn === bookIsbn) {
+          matchingItem = item;
+        }
+      });
+
+      if (matchingItem) {
+        matchingItem.quantity += 1;
+      } else {
+        cart.push({ isbn: bookIsbn, quantity: 1 });
+        console.log(cart);
+      }
+    }
+  });
+}
 moreBookInformation();
