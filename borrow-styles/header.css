@@ -95,6 +95,11 @@ body {
   color: rgb(6, 106, 106);
 }
 
+.cart-count {
+  font-weight: bold;
+  color: rgb(6, 106, 106);
+}
+
 .review-container .due-date {
   font-size: 20px;
   font-weight: bold;
