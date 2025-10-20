@@ -7,7 +7,7 @@
 // It also depends on booksHtml.js to render the books initially.
 
 import { booksData } from "./booksData.js";
-import { cart } from "../borrow-scripts/borrow-cart.js";
+import { addToCart } from "../borrow-scripts/borrow-cart.js";
 
 export function moreBookInformation() {
   const seeMoreInfo = document.querySelectorAll(".js-book-more-info");
@@ -56,22 +56,21 @@ export function moreBookInformation() {
   document.addEventListener("click", (e) => {
     if (e.target.classList.contains("borrow-button")) {
       const bookIsbn = e.target.dataset.isbn;
-
-      let matchingItem;
-
-      cart.forEach((item) => {
-        if (item.isbn === bookIsbn) {
-          matchingItem = item;
-        }
-      });
-
-      if (matchingItem) {
-        matchingItem.quantity += 1;
-      } else {
-        cart.push({ isbn: bookIsbn, quantity: 1 });
-        console.log(cart);
-      }
+      addToCart(bookIsbn);
+      
+      // Provide user feedback
+      const button = e.target;
+      const originalText = button.textContent;
+      button.textContent = "Added to My Borrowed!";
+      button.style.backgroundColor = "#4CAF50"; // Green color
+      button.style.color = "white";
+      
+      // Reset button after 2 seconds
+      setTimeout(() => {
+        button.textContent = originalText;
+        button.style.backgroundColor = "";
+        button.style.color = "";
+      }, 2000);
     }
   });
 }
-moreBookInformation();

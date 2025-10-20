@@ -19,7 +19,7 @@
           <img class="logo" src="images/Caraga_State_University.png" />
         </a>
       </div>
-      <div class="middle-section">Checkout <span>(3 Items)</span></div>
+      <div class="middle-section">Checkout <span class="js-cart-count">(0 Items)</span></div>
       <div class="right-section">
         <img class="locked" src="icons/lock.png" />
       </div>
@@ -27,33 +27,13 @@
 
     <div class="main-grid">
       <div class="review-grids">
-        <div class="review-container">
-          <div class="due-date">Due date: Tuesday, June 21</div>
-          <div class="checkout-data">
-            <div>
-              <img
-                class="image"
-                src="books/585b7c659a39c565051a521552cd58e4.jpg"
-              />
-            </div>
-            <div class="review-item-details">
-              <div class="name">The Subtle Art of Not Giving a F*ck</div>
-              <div class="request-info">
-                <span class="info">Requested on:</span> Sep 19, 2025
-              </div>
-              <div class="request-info">
-                <span class="info">Quantity:</span> 1
-              </div>
-              <div class="request-info">
-                <span class="info">Status:</span>
-                <span class="status">Pending</span>
-              </div>
-            </div>
-          </div>
-        </div>
+        <!-- Borrowed books will be dynamically added here -->
       </div>
 
       <div class="review-summary">Review</div>
     </div>
+
+    <script type="module" src="borrow-scripts/borrow-cart.js"></script>
+    <script type="module" src="borrow-scripts/borrow-html.js"></script>
   </body>
 </html>

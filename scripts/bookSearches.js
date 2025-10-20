@@ -3,6 +3,7 @@
 
 import { renderBooks, searchBook } from "./booksHtml.js";
 import { moreBookInformation } from "./seeMore.js";
+import { booksData } from "./booksData.js";
 
 // This script depends on functions from booksHtml.js and seeMore.js
 const searchBar = document.querySelector(".js-searchbar");
@@ -39,3 +40,7 @@ searchBar.addEventListener("keydown", (event) => {
     event.target.value = "";
   }
 });
+
+// Initial page load - render all books and set up event listeners
+renderBooks(booksData);
+moreBookInformation();

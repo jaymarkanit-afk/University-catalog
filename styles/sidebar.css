@@ -3,7 +3,7 @@
   top: 0;
   left: 0;
   bottom: 0;
-  width: 150px;
+  width: 190px;
   background-color: white;
   box-shadow: 0.5px 0.4px 7px rgba(0, 0, 0, 0.15);
 }
@@ -31,7 +31,8 @@
 }
 
 .digital {
-  font-size: 20px;
+  margin-top: 15px;
+  font-size: 25px;
   font-weight: 700;
   color: #14452f;
   letter-spacing: 1px;
@@ -41,11 +42,11 @@
 
 .library-catalog {
   font-size: 12px;
-  font-weight: 500;
+  font-weight: bold;
   color: #14452f;
   letter-spacing: 0.5px;
   font-family: "Montserrat", Arial, sans-serif;
-  margin-top: -2px;
+  margin-top: 0px;
 }
 
 .logo {
@@ -59,7 +60,7 @@
 }
 
 .sidebar-icons img {
-  width: 25px;
+  width: 23px;
 }
 
 .icons {
@@ -77,14 +78,14 @@
   background-color: green;
   border-top-left-radius: 50px;
   border-bottom-left-radius: 50px;
-  width: 120px;
+  width: 160px;
   margin-left: 20px;
   color: white;
 }
 
 .icon-name {
-  margin-left: 5px;
-  font-size: 15px;
+  margin-left: 10px;
+  font-size: 16px;
   font-family: roboto, Arial;
 }
 
