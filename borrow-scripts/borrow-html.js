@@ -1,3 +1,7 @@
+// Import necessary functions and data from other modules
+// This module handles rendering the borrowed books on the borrow page.
+// It retrieves the cart data and book details to generate the HTML content.
+
 import { getCart } from "./borrow-cart.js";
 import { booksData } from "../scripts/booksData.js";
 
