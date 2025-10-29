@@ -43,8 +43,13 @@ export function moreBookInformation() {
           <img src="${bookImage}" alt="${bookName}" />
           <p class="book-Name js-book-Name">${bookName}</p>
           <p class="book-Author js-book-Author">${bookAuthor}</p>
-          <p class="location">Located: ${bookLocation} | Shelves: ${bookShelves}</p>
           <p class="description">${bookDescription}</p>
+          <p class="location">Located: ${bookLocation} | Shelves: ${bookShelves}</p>
+          <div class="location-info">
+          <img src="icons/exclamation.png">
+          <p class="location">Classification: Circulation</p>
+          <p class="location">Genre: Programming</p>
+          </div>
           <button class="borrow-button" data-isbn="${bookIsbn}">Borrow book</button>
         `;
 
@@ -57,14 +62,14 @@ export function moreBookInformation() {
     if (e.target.classList.contains("borrow-button")) {
       const bookIsbn = e.target.dataset.isbn;
       addToCart(bookIsbn);
-      
+
       // Provide user feedback
       const button = e.target;
       const originalText = button.textContent;
       button.textContent = "Added to My Borrowed!";
       button.style.backgroundColor = "#4CAF50"; // Green color
       button.style.color = "white";
-      
+
       // Reset button after 2 seconds
       setTimeout(() => {
         button.textContent = originalText;

@@ -59,8 +59,8 @@ function renderBorrowedBooks() {
               <div class="request-info">
                 <span class="info">Status:</span>
                 <span class="status">Pending</span>
-                <div class="cancel-div"><button class="cancel-button js-cancel-button" data-isbn="${bookIsbn}">Cancel Request</button></div>
                 </div>
+                <div class="cancel-div"><button class="cancel-button js-cancel-button" data-isbn="${bookIsbn}">Cancel Request</button></div>
                 </div>
           </div>
         </div>

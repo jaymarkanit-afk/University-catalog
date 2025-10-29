@@ -63,24 +63,38 @@
 }
 
 .location {
-  width: 255px;
-  font-size: 19px;
+  width: 295px;
+  font-size: 14px;
   font-weight: 700;
-  color: #fff;
+  color: white;
+  margin-bottom: -13px;
+}
+
+.location-info {
+  position: relative;
+}
+
+.location-info img {
+  margin-left: -27px;
+  margin-top: -6px;
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #c0c0c0;
 }
 
 .description {
-  font-size: 16px;
-  height: 130px;
+  font-size: 19px;
+  height: 165px;
   overflow: hidden;
-  width: 255px;
+  width: 295px;
   text-align: justify;
   margin-top: -2px;
   color: #e0e0e0;
 }
 
 .borrow-button {
-  margin-top: 3px;
+  margin-top: 30px;
   background-color: #ffd814; /* Gold button */
   color: #2c4a36; /* Dark green text */
   border: none;
